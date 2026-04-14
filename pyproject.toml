@@ -1,0 +1,14 @@
+[project]
+name = "se-orm"
+version = "0.1.0"
+description = "SQLAlchemy ORM project with Alembic migrations"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "sqlalchemy>=2.0.48",
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
